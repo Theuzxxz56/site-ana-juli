@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episódio 1 ❤️</title>
+
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MeteFlix ❤️</div>
+</header>
+
+<div class="video-container">
+
+    <h1>Episódio 1 ❤️</h1>
+
+    <h2>Como tudo começou</h2>
+
+    <video controls autoplay width="100%">
+        <source src="../videos/episodio1.mp4" type="video/mp4">
+    </video>
+
+    <br><br>
+
+    <button onclick="window.location.href='home.html'">
+        ⬅ Voltar
+    </button>
+
+</div>
+
+<audio id="musica"></audio>
+
+<script src="../js/player.js"></script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episódio 4 ❤️</title>
+
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MeteFlix ❤️</div>
+</header>
+
+<div class="video-container">
+
+    <h1>Episódio 4 ❤️</h1>
+
+    <h2>nosso Ano</h2>
+
+    <video controls autoplay width="100%">
+        <source src="../videos/episodio1.mp4" type="video/mp4">
+    </video>
+
+    <br><br>
+
+   <button onclick="
+localStorage.setItem('pausarMusica','false');
+window.location.href='home.html';
+">
+⬅ Voltar
+</button>
+
+</div>
+
+<audio id="musica"></audio>
+
+<script src="../js/player.js"></script>
+<script>
+const video = document.querySelector("video");
+const musica = document.getElementById("musica");
+
+video.addEventListener("play", () => {
+    musica.pause();
+});
+</script>
+<script>
+localStorage.setItem("pausarMusica", "true");
+</script>
+</body>
+</html>

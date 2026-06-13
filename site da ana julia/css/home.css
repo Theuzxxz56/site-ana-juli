@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#141414;
+    color:white;
+}
+
+/* HEADER */
+header{
+    background:#000;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#E50914;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.usuario{
+    font-size:1rem;
+}
+
+/* BANNER */
+.banner{
+    position:relative;
+    height:500px;
+    background:
+    linear-gradient(
+        to right,
+        rgba(0,0,0,.85),
+        rgba(0,0,0,.4)
+    ),
+    url('../imagens/minhaimg.png.jpeg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.banner h1{
+    font-size:4rem;
+    max-width:700px;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:1.4rem;
+    max-width:700px;
+    margin-bottom:25px;
+}
+
+.btn-cta{
+    background:#E50914;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:bold;
+    width:fit-content;
+    transition:.3s;
+}
+
+.btn-cta:hover{
+    background:#b20710;
+    transform:scale(1.05);
+}
+
+/* CATALOGO */
+.catalogo{
+    padding:40px;
+}
+
+.catalogo h2{
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+/* EPISODIOS */
+.filmes{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.episodio{
+    width:260px;
+    background:#181818;
+    border-radius:12px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.episodio:hover{
+    transform:scale(1.08);
+}
+
+.episodio img{
+    width:100%;
+    height:340px;
+    object-fit:cover;
+}
+
+.episodio h3{
+    padding:15px 15px 5px;
+    color:white;
+}
+
+.episodio p{
+    padding:0 15px 15px;
+    color:#ccc;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+    .banner{
+        padding:30px;
+        height:400px;
+    }
+
+    .banner h1{
+        font-size:2.5rem;
+    }
+
+    .banner p{
+        font-size:1rem;
+    }
+
+    .filmes{
+        justify-content:center;
+    }
+
+    .episodio{
+        width:90%;
+    }
+}
+#abertura{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    z-index:9999;
+    color:white;
+    text-align:center;
+}
+
+
+
+.casal-abertura{
+    width:350px;
+    max-width:80%;
+    animation: aparecer 3s ease-in-out forwards;
+}
+
+@keyframes aparecer{
+    0%{
+        opacity:0;
+        transform:scale(0.5);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+
+.video-container{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+    text-align:center;
+}
+
+.video-container h1{
+    margin-bottom:10px;
+}
+
+.video-container h2{
+    color:#b3b3b3;
+    margin-bottom:25px;
+}
+
+.video-container video{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(229,9,20,.5);
+}
+
+.video-container button{
+    background:#E50914;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.video-container button:hover{
+    background:#c40812;
+}
